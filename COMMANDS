@@ -1,0 +1,22 @@
+pip install django
+pip install pillow
+pip install dotenv
+
+команды для активации .venv - виртуальное окружение:
+на windows - .venv\Scripts\activate
+
+ls - проверка директории, где я нахожусь
+cd [Название папки]- возможность сменить директории
+cd .. - вернуться назад
+pwd = Показывает весь маршрут пути
+python freeze > requierements.txt - посмортерть все скачанный библиотеки
+pip install -r requierements.txt - установить все бибилиотеки из <
+
+django-admin startproject core - создание сервера
+  ... - создать приложение
+python manage.py runserver - запуск сервера
+python manage.py makemigrations - подготовка к мирграции
+python manage.py migrate - проходим миграцию
+python manage.py createsuperuser - создание супер пользователя
+admin.site.register(...) - зарегестрировать в админке
+
